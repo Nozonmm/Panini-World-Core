@@ -10,9 +10,7 @@
     },
 
     "ServerScriptService": {
-      "Server": {
-        "$path": "src/server"
-      }
+      "$path": "src/ServerScriptService"
     },
 
     "StarterPlayer": {
@@ -65,7 +63,7 @@
     },
     "SoundService": {
       "$properties": {
-        "RespectFilteringEnabled": true
+        "RespectFilteringEnabled": false
       }
     }
   }
