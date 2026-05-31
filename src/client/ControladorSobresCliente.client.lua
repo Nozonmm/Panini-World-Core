@@ -43,4 +43,3 @@ EventoAbrirSobre.OnClientEvent:Connect(function(stickerId, rarezaGanada, datosSt
 	print("Rareza: " .. tostring(rarezaGanada))
 	print("Descripción: " .. tostring(datosSticker.Descripcion))
 end)
-
